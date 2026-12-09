@@ -1,5 +1,5 @@
 # react-template
-Simple react template site
+Simple react template I use
 
 ## How to use?
 1. Clone this repository
