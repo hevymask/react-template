@@ -1,0 +1,11 @@
+{
+  "routes": {
+    "notfound": {
+      "title": "Notfound"
+    },
+
+    "index": {
+      "title": "Hello world"
+    }
+  }
+}
