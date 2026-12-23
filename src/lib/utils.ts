@@ -2,7 +2,7 @@ import { setProjectConfig } from '@/lib/projectConfig'
 
 // Customize your options.
 export const projectConfig = setProjectConfig({
-  siteName: 'react-template'
+  siteName: '<your-project-name>'
 })
 
 export { cn } from "cn"

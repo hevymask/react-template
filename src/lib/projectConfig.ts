@@ -5,7 +5,6 @@ const projectConfigSchema = z.object({
 })
 
 type ProjectConfig = z.infer<typeof projectConfigSchema>
-
 export function setProjectConfig(config: ProjectConfig) {
   return projectConfigSchema.parse(config)
 }

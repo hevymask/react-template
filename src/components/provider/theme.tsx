@@ -1,5 +1,5 @@
-import { useEffect } from 'react'
 import { useDarkMode } from 'usehooks-ts'
+import { useEffect } from 'react'
 
 export function ThemeProvider() {
 	const { isDarkMode } = useDarkMode()
